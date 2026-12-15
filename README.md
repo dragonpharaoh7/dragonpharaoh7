@@ -26,4 +26,4 @@ Some things I build for fun:
 
 ## Contact
 
-- LinkedIn: [linkedin.com/in/loganjohnsoniu](https://www.linkedin.com/in/loganjohnsoniu)
+- Hot Wheels Racing Series: [github.com/dragonpharaoh7/hotwheelsracing](https://github.com/dragonpharaoh7/hotwheelsracing)
