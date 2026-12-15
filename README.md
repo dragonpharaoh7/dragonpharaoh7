@@ -14,8 +14,6 @@ I am a sports analytics student, mostly working on side projects and schoolwork 
 Some things I build for fun:
 
 - [Hot Wheels Racing Series](https://github.com/dragonpharaoh7/hotwheelsracing): a league manager for a Hot Wheels racing series, with standings, a schedule, race entry, and car, driver and team stats.
-- [Echoes of the Abyss](https://github.com/dragonpharaoh7/echoes-of-the-abyss): a website for a Starfinder tabletop campaign, with the party, locations, quests, lore and session log.
-- [Saltmarsh](https://github.com/dragonpharaoh7/saltmarsh): a campaign compendium site for a D&D 5e campaign set in Saltmarsh.
 
 ## Skills
 
