@@ -9,6 +9,14 @@ I'm a sports analytics student. Most of my work is side projects and coursework 
 - [NASCAR Driver Metric](https://github.com/dragonpharaoh7/nascar-driver-metric) (in progress): a driver rating metric for the NASCAR Cup Series.
 - [Spotify Playlist Data Analysis](https://github.com/atdiallo7/Spotify-Playlist-Data-Analysis) (group project, contributor): clusters songs by Spotify audio features and recommends songs based on how they sound.
 
+## Outside the classroom
+
+Some things I build for fun:
+
+- [Hot Wheels Racing Series](https://github.com/dragonpharaoh7/hotwheelsracing): a league manager for a Hot Wheels racing series, with standings, a schedule, race entry, and car, driver and team stats.
+- [Echoes of the Abyss](https://github.com/dragonpharaoh7/echoes-of-the-abyss): a website for a Starfinder tabletop campaign, with the party, locations, quests, lore and session log.
+- [Saltmarsh](https://github.com/dragonpharaoh7/saltmarsh): a campaign compendium site for a D&D 5e campaign set in Saltmarsh.
+
 ## Skills
 
 - Python: pandas, NumPy, SciPy, statsmodels, scikit-learn, matplotlib
