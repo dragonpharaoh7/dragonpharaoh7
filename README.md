@@ -19,7 +19,6 @@ Some things I build for fun:
 
 - Python: pandas, NumPy, SciPy, statsmodels, scikit-learn, matplotlib
 - Jupyter notebooks
-- HTML, CSS and JavaScript (the hobby sites above)
 - Git and GitHub
 
 ## Contact
