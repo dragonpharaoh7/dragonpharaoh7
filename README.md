@@ -1,6 +1,6 @@
 # Logan Johnson
 
-I'm a sports analytics student. Most of my work is side projects and coursework on topics that interest me. Outside of sports, I have also contributed to group projects.
+I am a sports analytics student, mostly working on side projects and schoolwork that is of interest to me. I most enjoyed my work with NCAA shot blocking, which I completed in summer 2026, where I built an expected goals stopped metric to assist coaches and players with NCAA advanced analytics. I have also worked on a Big Data Bowl 2027 project where I analyzed the wave drill vs. the pass-block drop drill, and I am in the process of creating a NASCAR driver metric. Outside of sports, I have also contributed to group projects.
 
 ## Projects
 
@@ -26,4 +26,4 @@ Some things I build for fun:
 
 ## Contact
 
-- Hot Wheels Racing Series: [github.com/dragonpharaoh7/hotwheelsracing](https://github.com/dragonpharaoh7/hotwheelsracing)
+- LinkedIn: [linkedin.com/in/loganjohnsoniu](https://www.linkedin.com/in/loganjohnsoniu)
