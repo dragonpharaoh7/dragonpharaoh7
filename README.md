@@ -5,12 +5,12 @@ I'm a sports analytics student. Most of my work is side projects and coursework 
 ## Projects
 
 - [NCAA Hockey Shot Blocking](https://github.com/dragonpharaoh7/Hockey-Shotblocks-Model-G598) (completed summer 2026): an expected goals stopped metric for shot blocks, built to help coaches and players with NCAA advanced analytics.
-- [NFL Big Data Bowl 2027](https://github.com/dragonpharaoh7/bdb2027-phase2): an analysis comparing the wave drill with the pass-block drop drill.
+- [NFL Big Data Bowl 2027](https://github.com/dragonpharaoh7/bdb2027-inside-the-wave-drill): an analysis comparing the wave drill with the pass-block drop drill.
 - [NASCAR Driver Metric](https://github.com/dragonpharaoh7/nascar-driver-metric) (in progress): a driver rating metric for the NASCAR Cup Series.
 
 ## Skills
 
-- Python: pandas, NumPy, SciPy, statsmodels, matplotlib
+- Python: pandas, NumPy, SciPy, statsmodels, scikit-learn, matplotlib
 - Jupyter notebooks
 - Git and GitHub
 
