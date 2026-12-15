@@ -1,6 +1,6 @@
 # Logan Johnson
 
-I'm a sports analytics student. Most of my work is side projects and coursework on topics that interest me. Outside of sports, I have also worked on group projects, including one on Spotify data.
+I'm a sports analytics student. Most of my work is side projects and coursework on topics that interest me. Outside of sports, I have also worked on group projects, including one about Spotify.
 
 ## Projects
 
